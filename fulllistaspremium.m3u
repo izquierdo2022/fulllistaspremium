@@ -18,7 +18,7 @@ http://181.225.190.242:8000/play/a002
 #EXTINF:-1 group-title="CINE" tvg-logo="https://drive.google.com/file/d/18ZoyFjCeowNklaD1rsFuvKw_jitRHCrh/view?usp=drive_link",AMC (1080P)
 http://200.48.65.77:8000/play/a01u
 
-#EXTINF:-1 group-title="CINE" tvg-name="https://drive.google.com/file/d/18ZoyFjCeowNklaD1rsFuvKw_jitRHCrh/view?usp=drive_link",AMC (1080P)
+#EXTINF:-1 group-title="CINE" tvg-logo="https://drive.google.com/file/d/18ZoyFjCeowNklaD1rsFuvKw_jitRHCrh/view?usp=drive_link",AMC (1080P)
 http://181.225.96.99:8000/play/a06b/index.m3u8
 
 #EXTINF:-1 group-title="CINE" tvg-logo="https://drive.google.com/file/d/1zK5bYsOnGVWKH3VF71QfP5bc1WBNRinc/view?usp=drive_link",AMC SERIES (480P)
